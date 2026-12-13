@@ -1,0 +1,4 @@
+sku,title,price,currency,availability
+DEMO-001,Example item,49.90,RON,in_stock
+DEMO-002,Example variant,59.90,RON,out_of_stock
+DEMO-003,"Example item, blue",79.00,RON,in_stock
