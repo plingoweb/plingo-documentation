@@ -10,3 +10,7 @@
 6. Agree on refresh cadence and error handling. An interrupted download must not be interpreted as an empty catalogue.
 
 The companion templates illustrate a minimal schema, not a guarantee of acceptance by any platform. Use the official website for current merchant contact information.
+
+## Google Shopping and CSS
+
+For merchants considering Comparison Shopping Services, see [PlinGO Google CSS](https://plingo.ro/google-css/) for the current service availability, conditions and cost simulator. Eligibility and results depend on Google and merchant account settings. A subscription does not guarantee savings or advertising results.
