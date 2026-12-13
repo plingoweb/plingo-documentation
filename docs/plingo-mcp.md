@@ -7,3 +7,7 @@ Use a compatible MCP client with Streamable HTTP support. Start with the protoco
 The public interface can expose product search (`search_products`), product details (`product_details`), comparisons (`compare_products`) and observed price history (`price_history`). Availability is controlled by the service. A missing tool or an unavailable endpoint must not be interpreted as permission to bypass restrictions.
 
 Use the [Model Context Protocol documentation](https://modelcontextprotocol.io/) for the protocol itself. Check public product pages for current price and stock; results are observations, not purchase guarantees. This guide contains no application credentials or private implementation details.
+
+## Request examples
+
+See [MCP request examples](mcp-examples.md) for initialization, discovery and a sample search. Negotiate the version and use the advertised schemas.
