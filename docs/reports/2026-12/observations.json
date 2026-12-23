@@ -1,0 +1,19 @@
+{
+    "month": "2026-12",
+    "market": "RO",
+    "currency": "RON",
+    "source": "https://plingo.ro/observatorul-preturilor/",
+    "methodology": "Sample of matched observed offers in Romania, RON. Each window is a separate sample; median percentage changes are not inflation, total market coverage, or a time-series index. No individual offers are included.",
+    "rows": [
+        {
+            "period_days": 30,
+            "checked_at": "2026-12-22T04:13:02Z",
+            "products": 30,
+            "stores": 3,
+            "down": 3,
+            "up": 9,
+            "same": 18,
+            "median_change_pct": 0
+        }
+    ]
+}
